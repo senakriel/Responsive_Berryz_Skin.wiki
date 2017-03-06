@@ -8,7 +8,7 @@
 개발 환경이 크롬 친화적이라 구형 익스플로러 같은 브라우저와의 호환을 고려하지 않아 타 브라우저에서의 정상 동작을 보장할 수 없는 점 참고해 주셨으면 좋겠습니다.
 
 ##페이지 바로가기
-* [Berryz Webshare Skin Markup](http://)
+* [Berryz Webshare Skin Markup](https://github.com/senakriel/Responsive_Berryz_Skin/wiki/Berryz-Webshare-Skin-Markup)
 
 ##개발 환경
 * Windows 10 home 64bit
