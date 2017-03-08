@@ -9,6 +9,7 @@
 
 ##페이지 바로가기
 * [Berryz Webshare Skin Markup](https://github.com/senakriel/Responsive_Berryz_Skin/wiki/Berryz-Webshare-Skin-Markup)
+* [How to use](https://github.com/senakriel/Responsive_Berryz_Skin/wiki/How-to-use)
 
 ##개발 환경
 * Windows 10 home 64bit
